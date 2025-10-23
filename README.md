@@ -90,3 +90,15 @@ MIT
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request！
+
+**重要提示：** 本项目是独立维护的版本，请将PR提交到 `yknothing/speakup` 仓库，而不是上游的原始仓库。
+
+详细的贡献指南请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+### 快速开始贡献
+
+1. Fork 本仓库（`yknothing/speakup`）
+2. 创建您的功能分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 创建Pull Request（**确保目标仓库是 `yknothing/speakup`**）
