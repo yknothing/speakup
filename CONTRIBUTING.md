@@ -86,3 +86,5 @@ git push origin feature/your-feature-name
 ## 许可证
 
 通过贡献代码，您同意您的贡献将在MIT许可证下发布。
+
+本 fork 中由 yknothing 拥有的修改和新增内容采用 MIT + NO CLAUDE License (MITNC-1.0)，详见 [LICENSE](LICENSE)。
