@@ -87,6 +87,8 @@ python starter.py
 
 MIT
 
+本仓库是 [nishuzumi/gemini-teacher](https://github.com/nishuzumi/gemini-teacher) 的 fork。上游仓库和本 fork 原本都没有 LICENSE 文件，README 中只写了“MIT”，没有许可证原文，也没有版权声明。上游内容保持不变，其权利仍归原作者所有。本 fork 中由 yknothing 拥有的修改和新增内容采用 MIT + NO CLAUDE License (MITNC-1.0)，详见 [LICENSE](LICENSE)。
+
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request！
